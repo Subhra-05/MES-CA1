@@ -1,0 +1,3 @@
+MOV B, #12H
+MOV A, #00H
+INC A
